@@ -1,3 +1,6 @@
+<!-- moved-to-paleopresto -->
+> **Moved:** this repository now lives at [paleopresto/presto-12k-DA](https://github.com/paleopresto/presto-12k-DA). This copy is kept so that existing runs and links keep working; new changes go to paleopresto/presto-12k-DA.
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20546082.svg)](https://doi.org/10.5281/zenodo.20546082)
 
 # PReSto Holocene DA Template
